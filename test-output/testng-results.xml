@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-28T12:58:23 IST" name="Suite" finished-at="2026-11-28T13:02:40 IST" duration-ms="257176">
+    <groups>
+    </groups>
+    <test started-at="2026-11-28T12:58:23 IST" name="Test" finished-at="2026-11-28T13:02:40 IST" duration-ms="257176">
+      <class name="testpkg1.HomePageTest">
+        <test-method is-config="true" signature="setupHomePage()[pri:0, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:43 IST" name="setupHomePage" finished-at="2026-11-28T12:59:44 IST" duration-ms="394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupHomePage -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:44 IST" name="verifyHomePageLogo" finished-at="2026-11-28T12:59:44 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method is-config="true" signature="setupHomePage()[pri:0, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:44 IST" name="setupHomePage" finished-at="2026-11-28T12:59:44 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupHomePage -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:44 IST" name="verifySearchFunctionality" finished-at="2026-11-28T12:59:45 IST" duration-ms="601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="setupHomePage()[pri:0, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:45 IST" name="setupHomePage" finished-at="2026-11-28T12:59:45 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupHomePage -->
+        <test-method signature="verifyCurrencySelection()[pri:3, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:45 IST" name="verifyCurrencySelection" finished-at="2026-11-28T12:59:46 IST" duration-ms="690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCurrencySelection -->
+        <test-method is-config="true" signature="setupHomePage()[pri:0, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:46 IST" name="setupHomePage" finished-at="2026-11-28T12:59:46 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupHomePage -->
+        <test-method signature="verifyHeaderButtons()[pri:4, instance:testpkg1.HomePageTest@fa4c865]" started-at="2026-11-28T12:59:46 IST" name="verifyHeaderButtons" finished-at="2026-11-28T12:59:46 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHeaderButtons -->
+      </class> <!-- testpkg1.HomePageTest -->
+      <class name="testpkg1.RegisterTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:58:19 IST" name="setupReport" finished-at="2026-11-28T12:58:23 IST" duration-ms="4285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method signature="verifyWeakPasswordRestriction()[pri:1, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:58:23 IST" name="verifyWeakPasswordRestriction" finished-at="2026-11-28T12:58:33 IST" duration-ms="10239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWeakPasswordRestriction -->
+        <test-method signature="verifyInvalidFirstNameRestriction()[pri:2, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:58:33 IST" name="verifyInvalidFirstNameRestriction" finished-at="2026-11-28T12:58:43 IST" duration-ms="9382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidFirstNameRestriction -->
+        <test-method signature="secondNameRestriction()[pri:3, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:58:43 IST" name="secondNameRestriction" finished-at="2026-11-28T12:58:51 IST" duration-ms="8246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondNameRestriction -->
+        <test-method signature="alphaNumericRestriction()[pri:4, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:58:51 IST" name="alphaNumericRestriction" finished-at="2026-11-28T12:59:00 IST" duration-ms="9281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- alphaNumericRestriction -->
+        <test-method signature="verifyInvalidphone()[pri:5, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:59:00 IST" name="verifyInvalidphone" finished-at="2026-11-28T12:59:08 IST" duration-ms="8282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidphone -->
+        <test-method signature="verifySuccessfulRegistration()[pri:6, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T12:59:08 IST" name="verifySuccessfulRegistration" finished-at="2026-11-28T12:59:22 IST" duration-ms="14003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulRegistration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testpkg1.RegisterTest@6ad82709]" started-at="2026-11-28T13:02:40 IST" name="teardown" finished-at="2026-11-28T13:02:41 IST" duration-ms="789" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testpkg1.RegisterTest -->
+      <class name="testpkg1.LoginTest">
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String)[pri:1, instance:testpkg1.LoginTest@4c178a76]" started-at="2026-11-28T12:59:24 IST" name="verifyLogin" data-provider="loginExcelData" finished-at="2026-11-28T12:59:30 IST" duration-ms="6599" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[anjana]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[amju7898]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String)[pri:1, instance:testpkg1.LoginTest@4c178a76]" started-at="2026-11-28T12:59:30 IST" name="verifyLogin" data-provider="loginExcelData" finished-at="2026-11-28T12:59:37 IST" duration-ms="6330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rahul]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rahul123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String)[pri:1, instance:testpkg1.LoginTest@4c178a76]" started-at="2026-11-28T12:59:37 IST" name="verifyLogin" data-provider="loginExcelData" finished-at="2026-11-28T12:59:43 IST" duration-ms="6826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Binu234@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+      </class> <!-- testpkg1.LoginTest -->
+      <class name="testpkg1.ProductTest">
+        <test-method is-config="true" signature="setupHomePage()[pri:0, instance:testpkg1.ProductTest@3bd82cf5]" started-at="2026-11-28T12:59:46 IST" name="setupHomePage" finished-at="2026-11-28T12:59:46 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupHomePage -->
+        <test-method signature="verifyAllCategoriesProductsDetails()[pri:1, instance:testpkg1.ProductTest@3bd82cf5]" started-at="2026-11-28T12:59:46 IST" name="verifyAllCategoriesProductsDetails" finished-at="2026-11-28T13:00:09 IST" duration-ms="22281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllCategoriesProductsDetails -->
+      </class> <!-- testpkg1.ProductTest -->
+      <class name="testpkg1.CheckoutTest">
+        <test-method signature="verifyCheckoutFlow()[pri:3, instance:testpkg1.CheckoutTest@247bddad]" started-at="2026-11-28T13:02:31 IST" name="verifyCheckoutFlow" finished-at="2026-11-28T13:02:40 IST" duration-ms="9405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutFlow -->
+      </class> <!-- testpkg1.CheckoutTest -->
+      <class name="testpkg1.CartTest">
+        <test-method signature="verifyShoppingCartFunctionality()[pri:2, instance:testpkg1.CartTest@544fa968]" started-at="2026-11-28T13:00:09 IST" name="verifyShoppingCartFunctionality" finished-at="2026-11-28T13:02:31 IST" duration-ms="141927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyShoppingCartFunctionality -->
+      </class> <!-- testpkg1.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
